@@ -157,6 +157,7 @@ const TRACKS = [
   { title:"All Too Well", file:"music/song-2.m4a" },
   { title:"Woh Din Bhi Kya Din The", file:"music/song-3.m4a" },
   { title:"Pink Clouding", file:"music/song-4.m4a" },
+  { title:"Drop Dead", file:"music/song-5.m4a" },
 ];
 const PHOTOS = [
   { src:"photos/chennai-4.jpg", cap:"IIT Madras", city:"Chennai" },
