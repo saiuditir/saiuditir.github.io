@@ -118,7 +118,7 @@ const PAPERS = [
   { y:2026, t:"Disentangling Time and Forecaster Effects in Probabilistic Forecasts: Bayesian Hierarchies and Latent Mixtures for Predictive Uncertainty", a:"<b>S. Rout</b>, F. Bassetti", v:"WiML @ NeurIPS 2026", proj:"fc", pdf:"#" },
   { y:2026, t:"Causal Classification for Decision-Making with Continuous Outcomes", a:"Y. Kawakami*, <b>S. Rout*</b>, J. Tian", v:"WiML @ NeurIPS 2026 · full version for IJCAI 2027", proj:"cc", pdf:"#" },
   { y:2026, t:"A Two-Way Security-by-Design Paradigm for Fortification of Industrial IoT", a:"A. K. Bapatla, <b>S. Rout</b>, S. P. Mohanty, E. Kougianos", v:"DACS 2024 · Springer LNEE", badge:"Best Paper", proj:"iot", pdf:"#" },
-  { y:2026, t:"Shadow Price Guided Microgrid Optimization", a:"P. G. Sarangi, A. Mahapatra, J. Mohapatra, U. K. Rout, <b>S. Rout</b>", v:"IEEE GCON 2026", pdf:"#" },
+  { y:2026, t:"Shadow Price Guided Microgrid Optimization", a:"P. G. Sarangi, A. Mahapatra, J. Mohapatra, <b>S. Rout</b>, U. K. Rout", v:"IEEE GCON 2026", pdf:"#" },
   { y:2024, t:"Electrical Properties Analysis of a Novel Aluminium Composite Fabricated by Powder Metallurgy", a:"U. K. Rout, R. K. Behera, B. P. Samal, <b>S. Rout</b>, D. K. Sahoo", v:"SCOPES 2024 · IEEE", pdf:"#" },
 ];
 
