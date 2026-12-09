@@ -57,7 +57,7 @@ const PROJECTS = [
     question:"How do LLM tokenizers fragment South Indic languages, and what does that do to small models answering medical questions in code-switched Hindi, Tamil and English?",
     did:["Surveyed the tokenizers behind 16 AI labs' models (byte-level BPE, SentencePiece, Unigram) and how morphology (isolating, agglutinative, fusional) breaks them.","Built fragmentation and morphology-aware metrics, and used attribution graphs and ablations to trace multilingual behaviour to circuits.","Evaluated small LMs for low-bandwidth, code-switched clinical dialogue with medical knowledge graphs."],
     why:"If your language costs three times the tokens, you get a worse model for the same price." },
-  { id:"kg", group:"research", title:"Clinical Knowledge Graphs", where:"Mondee Tech, IITM Research Park", when:"Oct 2025 –", city:"Chennai", tags:["GraphRAG","SLMs","healthcare"], anim:"graph", visual:"",
+  { id:"kg", group:"research", title:"Clinical Knowledge Graphs", where:"Mondee Tech, IITM Research Park", when:"Oct 2025 – Aug 2026", city:"Chennai", tags:["GraphRAG","SLMs","healthcare"], anim:"graph", visual:"",
     hook:"Small models, big hospitals, bad internet.",
     question:"Can small language models give grounded clinical answers inside hospitals with limited connectivity?",
     did:["Building medical knowledge graphs for structured clinical reasoning.","GraphRAG retrieval with small language models for a hospital chain providing free treatment, structuring eligibility, government-scheme and clinical information.","Part of my thesis work on low-resource clinical dialogue."],
@@ -170,7 +170,7 @@ const PHOTOS = [
 const EXPERIENCE = [
   ["2026 –","Founding Research Engineer","MBZUAI, Abu Dhabi"],
   ["2025 – 26","Visiting Student, Causal Inference","MBZUAI · Prof. Jin Tian"],
-  ["Oct 2025 –","Research & Engineering Intern","Mondee Tech, IITM Research Park"],
+  ["Oct 2025 – Aug 2026","Research & Engineering Intern","Mondee Tech, IITM Research Park"],
   ["Spring 2026","Exchange semester, CS","Politecnico di Milano"],
   ["2025","True North Scholar & Summer Intern","Bain & Company"],
   ["2024","Research Intern, Speech","SPIRE Lab, IISc"],
