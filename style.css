@@ -424,3 +424,6 @@ body.scrolled .fixed-tools{top:6px;transform:scale(.85);transform-origin:top rig
 #lb{flex-direction:column;gap:.8rem}
 #lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:6px;box-shadow:0 20px 60px #0008}
 #lb .lbcap{color:#fff;font:400 1.2rem var(--serif);opacity:.9}
+
+/* hide music videos */
+#film, div.mono:has(+ #film){display:none !important}
