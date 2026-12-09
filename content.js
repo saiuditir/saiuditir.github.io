@@ -159,6 +159,7 @@ const TRACKS = [
   { title:"Pink Clouding", file:"music/song-4.m4a" },
   { title:"Drop Dead", file:"music/song-5.m4a" },
   { title:"Sapphire", file:"music/song-6.m4a" },
+  { title:"Out of Style", file:"music/song-7.m4a" },
 ];
 const PHOTOS = [
   { src:"photos/chennai-4.jpg", cap:"IIT Madras", city:"Chennai" },
