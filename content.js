@@ -153,9 +153,9 @@ const VIDEOS = [
   { title:"Music video 3", note:"placeholder", file:"", youtube:"", poster:"videos/poster3.jpg" },
 ];
 const TRACKS = [
-  { title:"Untitled riff #1", file:"music/track1.mp3" },
-  { title:"Late-night acoustic", file:"music/track2.mp3" },
-  { title:"A cover I like", file:"music/track3.mp3" },
+  { title:"Song 1", file:"music/song-1.m4a" },
+  { title:"Song 2", file:"music/song-2.m4a" },
+  { title:"Song 3", file:"music/song-3.m4a" },
 ];
 const PHOTOS = [
   { src:"photos/chennai-4.jpg", cap:"IIT Madras", city:"Chennai" },
