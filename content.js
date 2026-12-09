@@ -162,7 +162,6 @@ const PHOTOS = [
   { src:"photos/ireland-1.jpg", cap:"Cork", city:"Ireland" },
   { src:"photos/chennai-3.jpg", cap:"IIT Madras", city:"Chennai" },
   { src:"photos/chennai-2.jpg", cap:"IIT Madras", city:"Chennai" },
-  { src:"photos/japan-3.jpg", cap:"Kyoto", city:"Japan" },
   { src:"photos/japan-2.jpg", cap:"Kyoto", city:"Japan" },
   { src:"photos/japan-1.jpg", cap:"Kyoto", city:"Japan" },
   { src:"photos/milan-1.jpg", cap:"Milan", city:"Milan" },
