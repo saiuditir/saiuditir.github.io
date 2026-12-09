@@ -163,10 +163,8 @@ const PHOTOS = [
   { src:"photos/dublin.jpg", cap:"Cork", city:"Ireland" },
   { src:"photos/chennai.jpg", cap:"IIT Madras", city:"Chennai" },
   { src:"photos/milan.jpg", cap:"Milan", city:"Milan" },
-  { src:"photos/abudhabi.jpg", cap:"Abu Dhabi", city:"Abu Dhabi" },
   { src:"photos/frisbee.jpg", cap:"Frisbee", city:"Chennai" },
   { src:"photos/theatre.jpg", cap:"Inter IIT theatre", city:"Chennai" },
-  { src:"photos/guitar.jpg", cap:"🎸", city:"Abu Dhabi" },
 ];
 const EXPERIENCE = [
   ["2026 –","Founding Research Engineer","MBZUAI, Abu Dhabi"],
