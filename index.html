@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saiuditi Rout · research</title>
+<meta name="description" content="Saiuditi Rout: research engineer at MBZUAI working on causal inference, interpretability, privacy and AI for neurodiversity.">
+<link rel="stylesheet" href="style.css">
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script src="content.js"></script>
+<script src="sketch.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg>
+
+<div id="stage"><div id="orbits"></div><div id="globe"></div></div>
+<div class="tools fixed-tools"><button class="ib wide" id="jump" title="jump (/)">/ jump</button>
+  <div class="styles" id="styles"><button data-s="atlas">atlas</button><button data-s="sketch">sketch</button><button data-s="zine">zine</button></div>
+  <button class="ib" id="dm">☾</button></div>
+<div id="clock" class="mono clock">--:--</div>
+<nav id="menu"></nav>
+<div class="where"><div class="mono hint">drag the globe · click a satellite</div><div class="city" id="wherec">Abu Dhabi</div><div class="mono" id="coords"></div></div>
+
+<section id="hero">
+  <div class="doodles" id="doodles"></div>
+  <div class="hero-l">
+    <div class="hello mono" id="hello">Hallo</div>
+    <h1 class="name">Saiuditi <i>Rout</i></h1>
+    <div class="role mono">Founding Research Engineer · MBZUAI</div>
+    <p class="tagline">I teach machines to <span class="rot" id="rot">explain themselves</span>,<br>and point them at <i>people who need them.</i></p>
+    <p class="intro">I work where causality, interpretability and privacy meet: who does a model's decision actually help, and what does it quietly remember about you? EE at IIT Madras, research at IISc and Politecnico di Milano. Now building at MBZUAI, and applying for an MS in ML / CS.</p>
+    <div class="links" id="links"></div>
+    <div class="status mono" id="status"></div>
+  </div>
+  <a class="scroll-hint mono" href="#about">scroll ↓</a>
+</section>
+<main id="panel">
+<!-- ================= ABOUT ================= -->
+<section id="about" class="sec">
+  <div class="kicker">01 · about</div>
+  <h2 class="h">Who I <i>am</i></h2>
+  <div class="oneliner" data-l="about"></div>
+  <p class="lead" id="aboutText"></p>
+  <div class="now mono">currently ▸ <b id="nowtxt"></b></div>
+  <div class="icons" id="icons"></div>
+  <div class="path" id="path"></div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section id="research" class="sec">
+  <div class="kicker">02 · research</div>
+  <h2 class="h">Research <i>case files</i></h2>
+  <div class="oneliner" data-l="research"></div>
+  <p class="sub">Click any file to zoom in.</p>
+  <div class="filters" id="rf"></div>
+  <div class="pgrid" id="pg"></div>
+</section>
+
+<!-- ================= PAPERS ================= -->
+<section id="papers" class="sec">
+  <div class="kicker">03 · papers</div>
+  <h2 class="h">Papers</h2>
+  <div class="oneliner" data-l="papers"></div>
+  <p class="sub">* equal contribution. Each thumbnail is the project behind the paper.</p>
+  <div id="publist"></div>
+</section>
+
+<!-- ================= AWARDS ================= -->
+<section id="awards" class="sec">
+  <div class="kicker">04 · honours</div>
+  <h2 class="h">The <i>trophy shelf</i></h2>
+  <div class="oneliner" data-l="awards"></div>
+  <div class="shelf" id="shelf"></div>
+</section>
+
+<!-- ================= LIFE (sketchbook) ================= -->
+<section id="life" class="sec">
+  <div class="kicker">05 · beyond the lab</div>
+  <h2 class="h">Beyond the <i>lab</i></h2>
+  <div class="oneliner" data-l="life"></div>
+  <div class="life" id="tidbits"></div>
+</section>
+
+<!-- ================= STUDIO ================= -->
+<section id="studio" class="sec">
+  <div class="kicker">06 · studio</div>
+  <h2 class="h">Acoustic <i>sessions</i></h2>
+  <div class="oneliner" data-l="studio"></div>
+  <div class="studio">
+    <div class="deck">
+      <div class="platter"><div class="vinyl" id="vinyl"><div class="label">S·R<br><small>side A</small></div></div></div>
+      <div class="arm" id="arm"></div>
+      <div class="deck-ui"><div class="mono">now spinning</div><div class="np" id="np">—</div><canvas id="viz"></canvas>
+        <div class="tl" id="tl"></div><audio id="aud"></audio></div>
+    </div>
+  </div>
+  <div class="mono" style="margin:2.2rem 0 .8rem">music videos · the reel</div>
+  <div class="film" id="film"></div>
+</section>
+
+<!-- ================= PHOTOS ================= -->
+<section id="photos" class="sec">
+  <div class="kicker">07 · photographs</div>
+  <h2 class="h">Proof I <i>touch grass</i></h2>
+  <div class="oneliner" data-l="photos"></div>
+  <div class="cities" id="stamps"></div>
+  <div class="gallery" id="polas"></div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="sec">
+  <div class="kicker">08 · contact</div>
+  <h2 class="h">Let's <i>talk</i></h2>
+  <div class="oneliner" data-l="contact"></div>
+  <div class="contact">
+    <a class="bigmail" id="bigmail"></a>
+    <div class="topics" id="topics"></div>
+    <div class="clinks" id="clinks"></div>
+    <div class="localtime mono" id="localtime"></div>
+  </div>
+</section>
+</main>
+<footer class="mono">© 2026 Saiuditi Rout · built with chai and late-night guitar · last updated Dec 2026</footer>
+
+<!-- project zoom overlay -->
+<div id="zoombox"></div>
+<div id="case" aria-hidden="true"><div class="case-in" id="caseIn"></div></div>
+<div id="lb"><img alt=""></div>
+
+<script src="anims.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
