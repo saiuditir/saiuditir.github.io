@@ -15,9 +15,9 @@ const PROFILE = {
 };
 
 const PLACES = [
-  { n: "Germany",     c: [10.45, 51.17], local: "Deutschland", hi: "Hallo",     note: "born" },
-  { n: "Japan",       c: [139.69, 35.69], local: "日本",        hi: "こんにちは", note: "Hoshinohikari school" },
-  { n: "Ireland",     c: [-6.26, 53.35], local: "Éire",        hi: "Dia duit",  note: "Educate Together school" },
+  { n: "Germany",     c: [9.18, 48.78], local: "Stuttgart", hi: "Hallo",     note: "born" },
+  { n: "Japan",       c: [135.77, 35.01], local: "京都",        hi: "こんにちは", note: "Hoshinohikari school" },
+  { n: "Ireland",     c: [-8.47, 51.90], local: "Corcaigh",        hi: "Dia duit",  note: "Educate Together school" },
   { n: "Bangalore",   c: [77.59, 12.97], local: "ಬೆಂಗಳೂರು",    hi: "ನಮಸ್ಕಾರ",   note: "IISc internship" },
   { n: "Bhubaneswar", c: [85.82, 20.30], local: "ଭୁବନେଶ୍ୱର",   hi: "ନମସ୍କାର",   note: "home base" },
   { n: "Chennai",     c: [80.27, 13.08], local: "சென்னை",      hi: "வணக்கம்",   note: "IIT Madras" },
@@ -158,8 +158,8 @@ const TRACKS = [
   { title:"A cover I like", file:"music/track3.mp3" },
 ];
 const PHOTOS = [
-  { src:"photos/tokyo.jpg", cap:"Tokyo", city:"Japan" },
-  { src:"photos/dublin.jpg", cap:"Dublin", city:"Ireland" },
+  { src:"photos/tokyo.jpg", cap:"Kyoto", city:"Japan" },
+  { src:"photos/dublin.jpg", cap:"Cork", city:"Ireland" },
   { src:"photos/chennai.jpg", cap:"IIT Madras", city:"Chennai" },
   { src:"photos/milan.jpg", cap:"Milan", city:"Milan" },
   { src:"photos/abudhabi.jpg", cap:"Abu Dhabi", city:"Abu Dhabi" },

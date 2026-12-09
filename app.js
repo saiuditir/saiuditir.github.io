@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const SECTIONS=[["about","About","Abu Dhabi","who I am"],["research","Research","Abu Dhabi","projects"],["papers","Papers","Milan","publications"],["awards","Honours","Chennai","trophy shelf"],["life","Beyond","Chennai","sketchbook"],["studio","Studio","Tokyo","guitar"],["photos","Photos","Dublin","postcards"],["contact","Contact","Abu Dhabi","say hi"]];
-const CITY=Object.fromEntries(PLACES.map(p=>[p.n,p.c]));CITY.Tokyo=CITY.Japan;CITY.Dublin=CITY.Ireland;
+const SECTIONS=[["about","About","Abu Dhabi","who I am"],["research","Research","Abu Dhabi","projects"],["papers","Papers","Milan","publications"],["awards","Honours","Chennai","trophy shelf"],["life","Beyond","Chennai","sketchbook"],["studio","Studio","Kyoto","guitar"],["photos","Photos","Cork","postcards"],["contact","Contact","Abu Dhabi","say hi"]];
+const CITY=Object.fromEntries(PLACES.map(p=>[p.n,p.c]));CITY.Kyoto=CITY.Japan;CITY.Cork=CITY.Ireland;
 
 /* ---------- style + mode ---------- */
 const q=new URLSearchParams(location.search);
