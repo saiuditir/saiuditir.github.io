@@ -153,9 +153,9 @@ const VIDEOS = [
   { title:"Music video 3", note:"placeholder", file:"", youtube:"", poster:"videos/poster3.jpg" },
 ];
 const TRACKS = [
-  { title:"Song 1", file:"music/song-1.m4a" },
-  { title:"Song 2", file:"music/song-2.m4a" },
-  { title:"Song 3", file:"music/song-3.m4a" },
+  { title:"Say You Won't Let Go", file:"music/song-1.m4a" },
+  { title:"All Too Well", file:"music/song-2.m4a" },
+  { title:"Woh Din Bhi Kya Din The", file:"music/song-3.m4a" },
 ];
 const PHOTOS = [
   { src:"photos/chennai-4.jpg", cap:"IIT Madras", city:"Chennai" },
