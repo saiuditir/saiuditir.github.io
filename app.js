@@ -171,5 +171,5 @@ document.body.insertAdjacentHTML('beforeend','<nav id="mini">'+SECTIONS.map(s=>`
 addEventListener('scroll',()=>{$('#mini').classList.toggle('on',scrollY>innerHeight*.8);document.body.classList.toggle('scrolled',scrollY>innerHeight*.8);$$('#mini a').forEach(a=>{const el=document.getElementById(a.dataset.n);const r=el.getBoundingClientRect();a.classList.toggle('on',r.top<innerHeight*.45&&r.bottom>innerHeight*.45)})},{passive:true});
 
 /* workaholic status ticker on home */
-const ST=[["now","AI for autism"]];
+const ST=[["now","AI for autism"],["also","causal decisions, one person at a time"],["also","neurons that memorise users"],["also","Bayesian models of uncertain experts"]];
 let sti=0;const drawSt=()=>{$('#status').innerHTML=`<span>${ST[sti][0]}</span> ${ST[sti][1]}<i class="cursor">▌</i>`;sti=(sti+1)%ST.length};drawSt();setInterval(drawSt,2400);
