@@ -129,7 +129,7 @@ $('#stamps').innerHTML=cities.map((c,i)=>`<button class="cty${i?'':' on'}" data-
 function drawPolas(c){$('#polas').innerHTML=PHOTOS.filter(p=>c==='all'||p.city===c).map((p,i)=>`<figure class="ph${i%5===0?' wide':''}" data-src="${p.src}"><img src="${p.src}" alt="${p.cap}" loading="lazy"><figcaption><b>${p.cap}</b><span>${p.city}</span></figcaption></figure>`).join('')}
 drawPolas('all');
 $('#stamps').onclick=e=>{const s=e.target.closest('[data-c]');if(!s)return;$$('.cty').forEach(x=>x.classList.toggle('on',x===s));drawPolas(s.dataset.c)};
-$('#polas').onclick=e=>{const f=e.target.closest('.ph');if(f){$('#lb img').src=f.dataset.src;$('#lb').classList.add('on')}};
+$('#polas').onclick=e=>{const f=e.target.closest('.ph');if(f){$('#lb img').src=f.dataset.src;($('#lb .lbcap')||$('#lb').appendChild(Object.assign(document.createElement('div'),{className:'lbcap'}))).textContent=f.querySelector('b').textContent+' · '+f.querySelector('span').textContent;($('#lb .lbcap')||$('#lb').appendChild(Object.assign(document.createElement('div'),{className:'lbcap'}))).textContent=f.querySelector('b').textContent+' · '+f.querySelector('span').textContent;$('#lb').classList.add('on')}};
 $('#lb').onclick=()=>$('#lb').classList.remove('on');
 
 /* ---------- contact ---------- */
