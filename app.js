@@ -26,7 +26,7 @@ let rk=0;setInterval(()=>{const r=$('#rot');rk=(rk+1)%PROFILE.rotating.length;r.
 setInterval(()=>$('#clock').textContent='ABU DHABI '+new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Dubai'})+' GST',1000);
 
 /* ---------- doodles ---------- */
-(function(){const D=[['guitar',3,16,64,'pk'],['torii',34,14,58],['notes',44,12,46,'pk'],['shamrock',26,90,50],['wheel',44,86,58],['spark',38,30,28,'pk'],['dag',3,82,52],['chai',36,62,50],['plane',30,40,58,'pk'],['spire',22,78,60],['dhow',6,62,64],['moon',20,58,44,'pk'],['frisbee',34,92,54],['spark',12,50,24,'pk'],['net',28,68,48,'pk']];
+(function(){const D=[['guitar',3,16,64,'pk'],['torii',34,14,58],['notes',44,12,46,'pk'],['shamrock',26,90,50],['wheel',44,86,58],['spark',38,30,28,'pk'],['dag',3,82,52],['coffee',36,62,50],['plane',30,40,58,'pk'],['spire',22,78,60],['dhow',6,62,64],['moon',20,58,44,'pk'],['frisbee',34,92,54],['spark',12,50,24,'pk'],['net',28,68,48,'pk']];
  const W=[['旅',29,20,'pk'],['ଓଡ଼ିଆ',37,47],['مرحبا',22,88],['வணக்கம்',8,70,'pk'],['Ciao!',30,77]];
  $('#doodles').innerHTML=D.map(([k,x,y,s,c],i)=>`<svg class="sk ${c||''}" viewBox="0 0 100 100" style="left:${x}%;top:${y}%;width:${s}px;height:${s}px;transform:translate(-50%,-50%) rotate(${(i*37%24)-12}deg)">${SK[k]}</svg>`).join('')+W.map(([t,x,y,c],i)=>`<span class="w ${c||''}" style="left:${x}%;top:${y}%;transform:rotate(${i%2?6:-7}deg)">${t}</span>`).join('')})();
 
@@ -136,7 +136,7 @@ $('#lb').onclick=()=>$('#lb').classList.remove('on');
 $('#bigmail').href='mailto:'+PROFILE.email;$('#bigmail').innerHTML=`${PROFILE.email}<span>→</span>`;
 $('#topics').innerHTML='<div class="mono">happy to talk about</div>'+['causal ML','interpretability','privacy','AI for neurodiversity','Bayesian models','LLMs & tokenization','research collaborations'].map(t=>`<span>${t}</span>`).join('');
 $('#clinks').innerHTML=Object.entries(PROFILE.links).map(([k,v])=>`<a href="${v}" target="_blank">${k} ↗</a>`).join('');
-setInterval(()=>{const t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'});const hr=+t.slice(0,2);$('#localtime').textContent=`it's ${t} in Abu Dhabi · ${hr>=6&&hr<12?'probably on my third chai ☕':hr<19&&hr>=12?'probably reading a paper 📄':hr<24&&hr>=19?'probably waiting on a training run ⏳':'still at it, yes, really ☾'}`},1000);
+setInterval(()=>{const t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'});const hr=+t.slice(0,2);$('#localtime').textContent=`it's ${t} in Abu Dhabi · ${hr>=6&&hr<12?'probably on my third coffee ☕':hr<19&&hr>=12?'probably reading a paper 📄':hr<24&&hr>=19?'probably waiting on a training run ⏳':'still at it, yes, really ☾'}`},1000);
 
 /* ---------- reveal on scroll ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');}}),{threshold:.12});

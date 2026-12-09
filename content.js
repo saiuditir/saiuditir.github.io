@@ -188,7 +188,7 @@ const LINES={
  life:["Things I do when the GPU is busy.","Stage lights, frisbees and 2 a.m. guitar.","The parts that don't fit on a CV."],
  studio:["Just me and an acoustic, recorded between training runs.","Out of tune, on purpose.","My other kind of signal processing."],
  photos:["Evidence that I occasionally leave the lab.","Snapshots from the dots on the globe.","Proof that I left the lab."],
- contact:["The best collaborations start with hello.","Inbox open, chai ready.","Say hi in any of my eight languages."],
+ contact:["The best collaborations start with hello.","Inbox open. On my third coffee.","Say hi in any of my eight languages."],
  nd:["Built with the people it's for.","Support that doesn't leave the caregivers behind."],
  cc:["Averages hide people.","Decisions happen one person at a time."],
  ip:["Privacy, but surgical.","Find the memory, then delete it."],

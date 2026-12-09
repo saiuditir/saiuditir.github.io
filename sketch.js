@@ -10,7 +10,7 @@ const SK={
  dhow:'<path d="M12 66 Q50 86 88 66 Z"/><path d="M50 66 V14"/><path d="M50 16 Q22 42 18 60 L50 58"/><path d="M8 82 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0"/>',
  plane:'<path d="M10 52 L90 18 L62 86 L48 60 Z"/><path d="M48 60 L90 18"/>',
  notes:'<ellipse cx="30" cy="74" rx="9" ry="7"/><ellipse cx="70" cy="64" rx="9" ry="7"/><path d="M39 74 V26 L79 16 V64"/><path d="M39 36 L79 26"/>',
- chai:'<path d="M22 44 H70 L64 84 H28 Z"/><path d="M70 52 q16 2 12 16 q-4 10 -16 6"/><path d="M36 36 q-6 -8 0 -16 q6 -8 0 -16 M50 36 q-6 -8 0 -16 q6 -8 0 -16"/>',
+ coffee:'<path d="M22 44 H70 L64 84 H28 Z"/><path d="M70 52 q16 2 12 16 q-4 10 -16 6"/><path d="M36 36 q-6 -8 0 -16 q6 -8 0 -16 M50 36 q-6 -8 0 -16 q6 -8 0 -16"/>',
  dag:'<circle cx="20" cy="50" r="9"/><circle cx="50" cy="22" r="9"/><circle cx="80" cy="50" r="9"/><circle cx="50" cy="80" r="9"/><path d="M28 45 L42 28 M58 28 L72 45 M28 56 L42 74 M58 74 L72 56 M29 50 H70"/>',
  moon:'<path d="M60 14 A36 36 0 1 0 86 64 A28 28 0 1 1 60 14 Z"/>',
  spark:'<path d="M50 10 Q54 46 90 50 Q54 54 50 90 Q46 54 10 50 Q46 46 50 10 Z"/>',
