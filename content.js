@@ -10,7 +10,7 @@ const PROFILE = {
   email: "saiuditi.rout@mbzuai.ac.ae",
   links: { CV: "resume.pdf", Scholar: "#", GitHub: "#", LinkedIn: "#" },
   rotating: ["explain themselves", "decide carefully", "keep secrets", "listen in every language"],
-  about: "I'm an Electrical Engineer from IIT Madras who ended up falling for machine learning's hardest question: <b>why</b>. Why does a model say what it says, who does a decision actually help, and what does a model quietly remember about you? I work across causal inference, interpretability and privacy, and I like pointing all of it at people who need it, from autistic people and their families to hospitals that run on low bandwidth.",
+  about: "Circuits at IIT Madras, code at Politecnico di Milano, and one question in between: machine learning&#39;s hardest, <b>why</b>. Why does a model say what it says, who does a decision actually help, and what does a model quietly remember about you? I work across causal inference, interpretability and privacy, and I like pointing all of it at people who need it, from autistic people and their families to hospitals that run on low bandwidth.",
   now: ["AI for neurodiversity @ MBZUAI", "causal classification", "privacy for flow-matching models"],
 };
 
