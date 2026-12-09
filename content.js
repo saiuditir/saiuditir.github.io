@@ -158,6 +158,7 @@ const TRACKS = [
   { title:"A cover I like", file:"music/track3.mp3" },
 ];
 const PHOTOS = [
+  { src:"photos/japan-2.jpg", cap:"Kyoto", city:"Japan" },
   { src:"photos/japan-1.jpg", cap:"Kyoto", city:"Japan" },
   { src:"photos/milan-1.jpg", cap:"Milan", city:"Milan" },
   { src:"photos/bhubaneswar-1.jpg", cap:"Bhubaneswar", city:"Bhubaneswar" },
