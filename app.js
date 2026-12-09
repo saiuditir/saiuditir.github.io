@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const SECTIONS=[["about","About","Abu Dhabi","who I am"],["research","Research","Abu Dhabi","case files"],["papers","Papers","Milan","publications"],["awards","Honours","Chennai","trophy shelf"],["life","Beyond","Chennai","sketchbook"],["studio","Studio","Tokyo","guitar"],["photos","Photos","Dublin","postcards"],["contact","Contact","Abu Dhabi","say hi"]];
+const SECTIONS=[["about","About","Abu Dhabi","who I am"],["research","Research","Abu Dhabi","projects"],["papers","Papers","Milan","publications"],["awards","Honours","Chennai","trophy shelf"],["life","Beyond","Chennai","sketchbook"],["studio","Studio","Tokyo","guitar"],["photos","Photos","Dublin","postcards"],["contact","Contact","Abu Dhabi","say hi"]];
 const CITY=Object.fromEntries(PLACES.map(p=>[p.n,p.c]));CITY.Tokyo=CITY.Japan;CITY.Dublin=CITY.Ireland;
 
 /* ---------- style + mode ---------- */
@@ -98,7 +98,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){closeCase();$('#lb').classLi
 if(location.hash.startsWith('#case-'))setTimeout(()=>openCase(location.hash.slice(6)),300);
 
 /* ---------- papers ---------- */
-$('#publist').innerHTML=PAPERS.map((p,i)=>`<div class="paper"><div class="th" data-i="${i}"></div><div><div class="t">${p.t}${p.badge?`<span class="badge">${p.badge}</span>`:''}</div><div class="a">${p.a}</div><div class="v">${p.v} · ${p.y}</div><div style="margin-top:.55rem"><a class="chip" href="${p.pdf}">PDF</a>${p.proj?` <button class="chip" data-case="${p.proj}">case file →</button>`:''}</div></div></div>`).join('');
+$('#publist').innerHTML=PAPERS.map((p,i)=>`<div class="paper"><div class="th" data-i="${i}"></div><div><div class="t">${p.t}${p.badge?`<span class="badge">${p.badge}</span>`:''}</div><div class="a">${p.a}</div><div class="v">${p.v} · ${p.y}</div><div style="margin-top:.55rem">${p.proj?`<button class="chip" data-case="${p.proj}">see the project →</button>`:''}</div></div></div>`).join('');
 $$('.paper .th').forEach(el=>{const p=PAPERS[el.dataset.i],pr=PROJECTS.find(x=>x.id===p.proj);mountAnim(el,pr?pr.anim:(i=>['india','graph'][i%2])(+el.dataset.i))});
 $('#publist').onclick=e=>{const b=e.target.closest('[data-case]');if(b)openCase(b.dataset.case,b.closest('.paper'))};
 

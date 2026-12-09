@@ -182,7 +182,7 @@ const EXPERIENCE = [
 /* rotating one-liners: shown under each section title and on project pages */
 const LINES={
  about:["I ask models <i>why</i>, then make them answer.","Eight cities, one question: who does this help?","Electrical engineer by training, curious by default."],
- research:["Fifteen experiments, still running in my head.","Every file starts with a question I couldn't let go of.","From causal graphs to Braille cells."],
+ research:["Fifteen experiments, still running in my head.","Every project starts with a question I couldn't let go of.","From causal graphs to Braille cells."],
  papers:["Ideas that made it onto paper.","Peer-reviewed, sleep-deprived, worth it.","Five papers, one Best Paper, many drafts."],
  awards:["Small trophies, big detours.","Proof that I show up.","From a Republic Day parade to a Best Paper stage."],
  life:["Things I do when the GPU is busy.","Stage lights, frisbees and 2 a.m. guitar.","The parts that don't fit on a CV."],
