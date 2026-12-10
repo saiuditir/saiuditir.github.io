@@ -161,6 +161,7 @@ const TRACKS = [
   { title:"Sapphire", file:"music/song-6.m4a" },
   { title:"Out of Style", file:"music/song-7.m4a" },
   { title:"Paper Rings", file:"music/song-8.m4a" },
+  { title:"Baby", file:"music/song-9.m4a" },
 ];
 const PHOTOS = [
   { src:"photos/chennai-4.jpg", cap:"IIT Madras", city:"Chennai" },
